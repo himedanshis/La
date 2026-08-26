@@ -14,7 +14,10 @@
       <br>
       <img src="https://i.postimg.cc/hGMbyjw9/IMG-3282.gif">
       <br>
-      <img src="https://i.postimg.cc/j2qdXbXk/IMG-9742.gif" width="110" align="left"> 
+      <img src="https://i.postimg.cc/j2qdXbXk/IMG-9742.gif" width="110" align="left"> Open to Learning & Growing, 
+      <br>
+      I Am Likened to a Seedling.
+      <br> <img src="https://i.postimg.cc/D0N7NKTV/IMG-7857.webp"> I'm Chatty too, Come Whisper me! #KINDNESS
       <br>
        <img src="https://i.postimg.cc/vHR0S4dT/IMG-7822-1.png" width="350px">
   </tr>
