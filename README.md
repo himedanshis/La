@@ -1,12 +1,22 @@
-<html>
-<table>
-<td>
-  <style>
-  td {
-  border: 1px solid black;
-  border-radius: 3px;
-}
-</style>
+<div align="center">
+<table border="0" cellpadding="0" cellspacing="0" width="100px" style="border-collapse: collapse; border: none;">
+  <tr>
+    <td width="80%" valign="middle" align="center" style="border: none; padding-right: 15px;">
+      <img src="https://i.postimg.cc/tRvRJFV8/IMG-7822.webp" width="350px">
+      <br>
+  <img src="https://i.postimg.cc/qvybjVrf/IMG-8024.webp" width="110" align="right"> If I Was a Bug I'd be a Millipede
+      <br>
+      Speak to Me with Dignity & I Shall Do The Same <img src="https://i.postimg.cc/dVMp4BX4/IMG-7716.gif">
+      <br>
+      I Have Numerous Things I like, 
+      <br>
+      Ask & You Will Receive.
+      <br>
+      <img src="https://i.postimg.cc/hGMbyjw9/IMG-3282.gif">
+      <br>
+      <img src="https://i.postimg.cc/j2qdXbXk/IMG-9742.gif" width="110" align="left"> 
+      <br>
+       <img src="https://i.postimg.cc/vHR0S4dT/IMG-7822-1.png" width="350px">
+  </tr>
 </td>
 </table>
-</html>
