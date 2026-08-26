@@ -28,6 +28,11 @@
 <table border="0" cellpadding="0" cellspacing="0" width="100px" style="border-collapse: collapse; border: none;">
   <tr>
     <td width="80%" valign="middle" align="center" style="border: none; padding-right: 15px;">
+      <video width="320" height="240" controls>
+  <source src="movie.mp4" type="video/mp4">
+  <source src="movie.ogg" type="video/ogg">
+Your browser does not support the video tag.
+</video>
     </td>
   </tr>
 </table>
